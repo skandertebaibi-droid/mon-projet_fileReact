@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
+
 function Presentation() {
   return (
     <>
@@ -17,7 +18,7 @@ function Presentation() {
                             accueillant.
                         </p>
         
-                        <Link to="/Inscription">Inscription</Link>
+                        <Link to="/inscription">Inscription</Link>
                     </div>
                 </div>
             </div>
@@ -44,7 +45,7 @@ function Presentation() {
                                     <img src="/assets/img/bboy image 2.webp" className="d-block w-100" alt="bboy freez"/>
                                 </div>
                             </div>
-                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                            <button className="carousel-control-prev" type="button" data-bs-target="#carouselExample"
                                 data-bs-slide="prev">
                                 <span className="carousel-control-prev-icon" aria-hidden="true"></span>
                                 <span className="visually-hidden">Previous</span>
@@ -52,7 +53,7 @@ function Presentation() {
                             <button className="carousel-control-next" type="button" data-bs-target="#carouselExample"
                                 data-bs-slide="next">
                                 <span className="carousel-control-next-icon" aria-hidden="true"></span>
-                                <span classNameName="visually-hidden">Next</span>
+                                <span className="visually-hidden">Next</span>
                             </button>
                         </div>
                     </div>
@@ -64,6 +65,18 @@ function Presentation() {
                     </div>
                 </div>
             </div>
+        </section>
+
+
+        <section>
+          <div className='video-content'>
+            <h2>Découvrez le niveaux De notre proffeseur ce que il va apporter au etudient de l'ecole</h2>
+            <iframe src="https://youtu.be/embed/IRLR7KLwZRw?si=mbt_e4ewIT7ZytW5"
+            title="Decouvrez le niveaux De notre proffeseur ce que il va apporter au etudient de l'ecole"
+            className='video-iframe'
+            allowFullScreen
+            ></iframe>
+          </div>
         </section>
          
 
