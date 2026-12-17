@@ -1,8 +1,37 @@
-# React + Vite
+# ECOLE DE DANSE 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+Ecole de danse en ligne sert a proposer des prestation de service
 
-Currently, two official plugins are available:
+## Technologies utilisées
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- JSON Server
+- React
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Installation
+
+1. Cloner le projet :
+   git clone https://github.com/Ilaria-Digital-School/Projet.DeveloppeurWebFull.Tebaibi.Skander.2026.git
+
+2. Installer les dépendances :
+   npm install
+
+## Lancement du projet
+
+Lancer le serveur avec :
+npm run dev
+
+## Fonctionnalités
+- Affichage des prestation des services proposer des differents cours est des professeurs disponnibles
+- Ajout au panier , reservation directement afficher au panier
+- Consultation du panier avec les pack de cours choisi
+- Calcul du total des pack de cours choisi
+- Affiche une description de  l'ecole de danse 
+
+## Auteur
+Skander Tebaibi
+ 
+

@@ -1,0 +1,653 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+
+
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+
+main{
+    width: 100%;
+    border: 1px solid black;
+    flex: 1;
+
+   
+
+}
+
+p{
+    font-size: 20px;
+    text-align: justify;
+    margin: 20px 20px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+   
+
+}
+
+
+
+.titre_style{
+    color: rgb(159, 101, 25);
+
+}
+
+
+
+.banner{
+    height: 600px;
+    background-image: url(../IMAG/bboy-image3.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+
+.banner a{
+    background-color: blanchedalmond;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+
+}
+
+
+.banner2{
+    background-color: blanchedalmond;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    background-image: url(../IMAG/logo_école_de_danse.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.banner2 a{
+    background-color: blanchedalmond;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+.banner3{
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+   
+    
+}
+
+form{
+    width: 100%;
+    text-align: left;
+    margin: auto 0%;
+    display: flex;
+    flex-direction: column;
+    
+
+}
+
+
+
+
+
+header{
+
+    width: 100%;
+    border: 2px solid black;
+    background-color: blanchedalmond;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right:  5px;
+    font-size: small;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0%;
+    border-radius: 5px;
+    flex-wrap: wrap;
+    list-style: none;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    
+
+    
+    
+}
+
+header ul{
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    list-style: none;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 0% auto;
+
+}
+header a , footer a{
+    color: black;
+    text-decoration: none;
+ }
+
+h1{
+    text-align: center;
+    text-shadow: 2px 1px black ;
+  
+
+}
+
+h2{
+    border-bottom: 2px solid black;
+}
+
+
+.content-flexbox img{
+
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    border: 2px solid #d7d7d7;
+    border-radius: 5px;
+    margin: 20px 30px;
+  
+
+   
+}
+
+
+.content-flexbox {
+    /* background-color: #ececec; */
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: center;
+    align-items: center;
+
+  
+    
+}
+
+.content-flexbox >h3{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 20px;
+    
+}  
+
+
+
+.contact{
+    text-align: center;
+    padding: 20px ;
+    margin: 20px auto;
+    border: 2px solid rgb(189, 189, 189);
+    border-radius: 2px ;
+}
+
+
+
+.contact-container{
+   
+    text-align: center;
+    padding: 20px ;
+    width: 100%;
+    margin: 20px auto;
+    border: 2px solid rgb(189, 189, 189);
+    border-radius: 2px ;
+   
+  
+}
+   
+    
+.contenair2{
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+    
+
+.contenair{
+    align-self: flex-end;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button  {
+    background-color: blanchedalmond;
+    color:  black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px 20px;
+    margin: 0px auto;
+}
+
+button:hover{
+    background-color: blanchedalmond ;
+    font-size: larger;
+    color: black;
+}
+
+button:focus{
+    background-color:blanchedalmond;
+}
+
+button:active{
+    font-size: 10px;
+
+     
+}
+
+
+
+.container-about{
+    display:flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    gap: 20px;
+    
+    
+
+}
+
+
+
+.content-flexbox p:last-of-type{
+    font-weight: 900;
+    font-size: 20px;
+
+}
+
+iframe{
+    display: block;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    border: 1px solid black;
+   
+   
+
+}
+
+.footer-right {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    border: 0;
+
+
+}
+
+.foot-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+i{
+    margin: 20px 20px;
+    padding: 20px 20px;
+    margin: 0% auto;
+    flex-wrap: wrap;
+    text-decoration: none;
+}
+
+
+.content_footer{
+    display: flex;
+    gap: 0;
+
+    
+}
+
+
+.contenair1{
+    width: 100%;
+    overflow-x: auto;
+
+}
+
+.content-table{
+    /* background-color: #ececec; */
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: 0 auto;
+    padding: 20px;
+    overflow: hidden;
+    overflow-x: auto;
+    position: relative;
+    
+
+}
+
+table img{
+    width: 200px;
+    padding: 20px;
+    margin:0% auto;
+
+
+}
+
+.section-panier{
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: 0 auto;
+    padding: 20px;
+    overflow: hidden;
+    overflow-x: auto;
+    position: relative;
+
+}
+
+
+.table2 {
+   background-color:blanchedalmond ;
+   width: 100%;
+   padding: 10px;
+   border: 2px solid rgb(204, 204, 204); 
+   border-radius: 5px;
+   text-align: center;
+   border-collapse: collapse;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin: 20px 10px;
+   overflow: hidden;
+}
+
+
+
+
+caption{
+    width: 100%;
+    background-color: blanchedalmond;
+    border: 2px solid rgb(204, 204, 204) ;
+    border-radius: 5px;
+    text-align: center;
+    caption-side: top;
+    border-collapse: collapse;
+}
+
+
+thead th{
+    border : 2px solid rgb(204, 204, 204);
+    text-align: center;
+
+}
+
+td{
+    border-radius: 5px;
+    border: 2px solid rgb(204, 204, 204);
+    border-collapse: collapse;
+}
+
+tr{
+    border : 2px solid rgb(204, 204, 204);
+    
+
+
+}
+
+
+
+.table1 th{
+    Background-color: blanchedalmond;
+    width: 100%;
+    border: 2px solid rgb(204, 204, 204);
+    border-radius: 5px;
+    padding: 10px 10px;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+th{
+    border: #d7d7d7;
+    border-radius: 1px solid grey;
+
+}
+
+
+
+
+
+
+
+
+.table1{
+    Background-color: blanchedalmond;
+    Width: 100%;
+    padding: 10px;
+    border: 2px solid rgb(204, 204, 204);
+    border-radius: 5px ;
+    border-collapse: collapse;
+    overflow-x: auto;
+    position: relative;
+
+
+}
+.table1 td{
+    background-color: blanchedalmond;
+    border: 2px solid rgb(204, 204, 204);
+    text-align: center;
+}
+
+
+footer i{
+    display:flex;
+    margin:0% auto;
+    width: 50px;
+}
+
+
+
+footer{
+    border: 1px solid black;
+    background-color: antiquewhite;
+    padding: 10px;
+    margin: 1px;
+}
+   
+
+
+.new_dis{
+    position:absolute;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: aquamarine;
+    padding: 5px;
+    
+    
+}
+
+
+
+
+.section-form{
+    width: 100%;
+    padding: 20px;
+    margin: 20px auto;
+    border: 2px solid rgb(195, 195, 195);
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    margin: 0% auto;
+    font-weight: bold;  
+
+}
+
+#inscription2 fieldset{
+    text-align: center;
+    width: 100%;
+    margin: 0% auto;
+}
+
+
+
+
+form{
+     text-align: center;
+      padding: 20px ;
+      width: 100%;
+      margin: 20px auto;
+      border: 2px solid rgb(189, 189, 189);
+      border-radius: 2px ;
+}
+
+
+fieldset{
+    
+    text-align: center;
+    border: 2px solid rgb(195, 195, 195);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    
+
+}
+
+
+
+#mdp{
+    border: 1px solid  rgb(195, 195, 195);
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="tel"],
+select{
+    width: 100%;
+    border: 1px solid rgb(195, 195, 195);
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+
+}
+   
+  
+
+
+
+
+
+   
+
+
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+input[type="file"],
+input[type="image"],
+input[type="radio"],
+input[type="checkbox"],
+input[type="number"],
+select{
+    background-color:blanchedalmond;
+    color:  black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px 20px;
+    margin: 0px auto;
+
+}
+
+
+.section-titleh2{
+    position: relative;
+    bottom: 10px;    
+}
+
+/* 
+.scroll-to-top {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+} */
+
+
+ .scroll-to-top {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+}
+
+
+
+.scroll-to-top :hover{
+    border: 1px solid black;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: bisque;
+    transform: translateY(-4px);
+
+    
+}
+
+
+.section-titleh3{
+    margin: 10px 
+}
