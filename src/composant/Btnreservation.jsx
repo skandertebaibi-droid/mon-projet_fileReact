@@ -3,37 +3,61 @@ import { useState, useEffect} from 'react'
 import { data, Form } from 'react-router-dom'
 
 
-function Btnreservation({id, nom , prix , img}) {
+
+// const reservationKey = "reservationCours";
 
 
-    const [Btnreservation, setBtnreservation]= useState()
+// function loadReservation() {
+
+//   try {
+//     const save = localStorage.getItem(reservationKey) 
+//     return save ? JSON.parse(save) : []
+
+//   } catch {
+
+//     return []
+     
+//   }
+// }
 
 
-    useEffect(()=>{
-
-        const btn = setBtnreservation((click)=>{
-        click.JSON.parse(localStorage.getItem("reservationCours") || []);
-        
-        const newsReservation = {
-            id : Date.new(),
-            nom : nom ,
-            prix: prix ,
-            img: img ,
-
-        }
-
-         btn.push(newsReservation)
-         localStorage.setItem("reservationCours", JSON.stringify(newsReservation));
-         Form.reset()
+function Btnreservation({id, nom , prix }) {
 
 
-
+    const [Btnreservation, setBtnreservation]= useState(()=>{
+      return JSON.parse(localStorage.getItem("reservationCours")) || [];
     })
 
 
 
+    useEffect(()=>{
 
-    },[setBtnreservation]);
+      localStorage.setItem("reservationCours", JSON.stringify(Btnreservation))
+
+
+
+    },[Btnreservation])
+
+
+     const handleReservation = ()=>{
+      const newReservation = {
+        id : Date.now(),
+        nom : nom ,
+        prix : prix ,
+        date : new Date().toLocaleDateString()
+
+      }
+
+      setBtnreservation((el)=>[...el, newReservation])
+
+     }
+
+
+ 
+
+
+
+
 
 
   
@@ -42,7 +66,7 @@ function Btnreservation({id, nom , prix , img}) {
   return (
     <>
 
-    <button type='button' oneClick={btn} className='btnReservation'>
+    <button type='button' oneClick={handleReservation} className='btnReservation'>
      réservervation
     </button>
     

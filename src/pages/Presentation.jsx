@@ -1,30 +1,15 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import Banner from '../composant/Banner'
 
 
 function Presentation() {
   return (
     <>
       <main>
-        <section className="banner2">
-            <div className="container text-center">
-                <div className="row">
-                    <div className="col-6 col-xs-12">
-                        <h2>Bienvenue à notre école de danse</h2>
-                        <p>Découvrez nos cours de danse pour tous les niveaux et âges.</p>
-                        <p>
-                            Notre école de danse vous propose des cours pour tous les âges et niveaux, dans un cadre chaleureux
-                            et
-                            accueillant.
-                        </p>
-        
-                        <Link to="/inscription">Inscription</Link>
-                    </div>
-                </div>
-            </div>
-        </section>
+    
 
-      
+        <Banner className="banner" ctaTo="/inscription" ctaLabel="Découvrez l'école"/>
 
         <section className="banner3">
             <h2>Proffesseur de breakdance</h2>

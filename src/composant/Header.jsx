@@ -22,10 +22,10 @@ function Header() {
                             <Link className='nav-link' to="/presentation">Présentation</Link>
                         </li>
                         <li className="nav-item">
-                            <Link className='nav-link' to="/a_propos_de_l'ecole">A propos de l'école</Link>
+                            <Link className='nav-link' to="/a_propos_de_lecole">A propos de l'école</Link>
                         </li>
                         <li className="nav-item">
-                            <Link className='nav-link' href="/contact">Contact</Link>
+                            <Link className='nav-link' to="/contact">Contact</Link>
                         </li>
                         <li className="nav-item">
                             <Link className='nav-link' to="/inscription">inscription</Link>

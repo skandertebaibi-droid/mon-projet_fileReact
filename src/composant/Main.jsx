@@ -1,15 +1,65 @@
 import React from 'react'
-import { useState } from 'react'
+import { useState , useEffect } from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 import { Link } from 'react-router-dom';
+import Banner from './Banner';
 
 
 
 function Main() {
 
 
-    const [Cours, setCours]= useState([])
+     const coursDisponible = [
+        {
+          id: 1, nom :  "Cours de breakdance", prix : 40 , img : [
+            "/assets/img/bboy imag 1.webp",
+            "/assets/img/bboy image 2.webp"
+          ]
+        },
+        {
+            id : 2, nom : "Cours Powermoves", prix : 50 , img : ["/assets/img/POWERMOVE.webp"]
+        },
+        {
+          id : 3, nom : "Cours de Tricking", prix : 60 , img : ["/assets/img/tricking2.webp"]
+        }
+     ]
+
+
+  
+      const [Btnreservation, setBtnreservation]= useState(()=>{
+        return JSON.parse(localStorage.getItem("reservationCours")) || [];
+      })
+  
+  
+  
+      useEffect(()=>{
+  
+      localStorage.setItem("reservationCours", JSON.stringify(Btnreservation))
+  
+  
+  
+      },[Btnreservation])
+  
+  
+       const handleReservation = (cours)=>{
+        const newReservation = {
+          id : Date.now(),
+          date : new Date().toLocaleDateString(),
+          nom : cours.nom,
+          prix : cours.prix,
+          img : cours.img , 
+
+  
+        }
+  
+        setBtnreservation((el)=>[...el, newReservation])
+  
+       }
+  
+  
+   
+  
 
 
 
@@ -18,22 +68,9 @@ function Main() {
 
     <>
             <main>
-                <section className="banner">
-                    <div className="container text-center">
-                        <div className="row">
-                            <div className="col-6 col-xs-12">
-                                <h2>Bienvenue à notre école de danse</h2>
-                                <p>Découvrez nos cours de danse pour tous les niveaux et âges.</p>
-                                <p>
-                                    Notre école de danse vous propose des cours pour tous les âges et niveaux, <br /> dans un cadre
-                                    chaleureux et accueillant.
-                                </p>
 
-                                <Link to="/presentation">Découvrez l'école</Link>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                <Banner className="banner" ctaTo="/presentation" ctaLabel="Découvrez l'école"/>
+                
 
                 <section>
                     <h2>Notre école de danse urbaine vous ouvre ses portes !</h2>
@@ -51,9 +88,6 @@ function Main() {
                                 <div id="carouselExample" className="carousel slide">
                                     <div className="carousel-inner">
                                         <div className="carousel-item active">
-                                            <img src="/assets/img/skander teb.webp" className="d-block w-100" alt="freez de bboy skande" />
-                                        </div>
-                                        <div className="carousel-item">
                                             <img src="/assets/img/bboy imag 1.webp" className="d-block w-100" alt="freez de type hand stand" />
                                         </div>
                                         <div className="carousel-item">
@@ -83,7 +117,7 @@ function Main() {
                             <div className="col-12 col-md-5">
                                 <h2>Cours de breakdance</h2>
                                 <p>cours d'essai 40$</p>
-                                <button type="button">reservation</button>
+                                <button type="button" onClick={()=>handleReservation(coursDisponible[0])}>reservation</button>
                             </div>
                         </div>
                     </div>
@@ -100,19 +134,27 @@ function Main() {
 
                 <section className="content-flexbox">
                     <div className="container" id="cours">
-                        <article>
-                            <h3>cours de breakdanse</h3>
-                            <img src="/assets/img/bboy imag 1.webp" alt="cours breakdance" />
-                            <h4>cours d'essai 40$</h4>
-                            <button type="button" className="btnBreakCours">reservation</button>
+                        {coursDisponible.map((cours)=>(
+                        <article key={cours.id}>
+                            <h3>{cours.nom}</h3>
+                            <img src={Array.isArray(cours.img) ? cours.img[0] : cours.img} alt={cours.nom} />
+                            <h4>cours d'essai {cours.prix}$</h4>
+                            <button type="button" onClick={()=>handleReservation(cours)} className="btnBreakCours">reservation</button>
                         </article>
+                        ))}
 
-                        <article>
-                            <h3>cours powermoves</h3>
+                        {/* <article>
+                            <h3>Cours Powermoves</h3>
                             <img src="/assets/img/POWERMOVE.webp" alt="cours powermoves" />
                             <h4>cours d'essai 50$</h4>
-                            <button type="button" className="btnBreakCours">reservation</button>
+                            <button type="button" onClick={()=>handleReservation.map()} className="btnBreakCours">reservation</button>
                         </article>
+                        <article>
+                            <h3>Cours de Tricking</h3>
+                            <img src='/assets/img/tricking2.webp' alt='cours de tricking '/>
+                            <h4>cours d'essai 60$</h4>
+                            <button type='button' onClick={()=>handleReservation.map()}></button>
+                        </article> */}
                     </div>
                 </section>
 

@@ -38,7 +38,7 @@ function Footer() {
 
               <iframe title="Localisation de l'école de danse"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1547.979645904014!2d6.0768761355503145!3d46.26640411291239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c63cf8bb92195%3A0x50c55f121eb8d4!2s178%20Imp.%20Gaston%20Laverri%C3%A8re%2C%2001280%20Pr%C3%A9vessin-Mo%C3%ABns!5e0!3m2!1sfr!2sfr!4v1797236413075!5m2!1sfr!2sfr"
-                loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                loading="lazy" referrerPolicy="strict-origin-when-cross-origin">
               </iframe>
 
             </div>
