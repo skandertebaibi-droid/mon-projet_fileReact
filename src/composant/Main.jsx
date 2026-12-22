@@ -69,7 +69,7 @@ function Main() {
     <>
             <main>
 
-                <Banner className="banner" ctaTo="/presentation" ctaLabel="Découvrez l'école"/>
+                <Banner/>
                 
 
                 <section>

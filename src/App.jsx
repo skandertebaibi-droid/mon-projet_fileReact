@@ -11,11 +11,11 @@ import ScrollToTop from "./composant/ScrollToTop"
 
 import A_propos_de_lecole from "./pages/A_propos_de_lecole"
 import  Presentation  from "./pages/Presentation"
+import Contact from "./pages/Contact"
 // import Inscription from "./pages/Inscription"
 // import Connexion from "./pages/Connexion"
-// import  Contact  from "./pages/Contact"
-// import Panier from "./pages/Panier"
 
+// import Panier from "./pages/Panier"
 
 
 
@@ -42,6 +42,7 @@ function App() {
         <Route path="/" element={<Main/>}/>
         <Route path="/presentation" element={<Presentation/>}/>
         <Route path="/a_propos_de_lecole" element={<A_propos_de_lecole/>}/>
+        <Route path="/contact" element={<Contact/>}/>
        
       </Routes>
     

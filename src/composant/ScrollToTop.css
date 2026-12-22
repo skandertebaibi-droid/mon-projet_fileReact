@@ -1,0 +1,9 @@
+.scroll-to-top{
+    display: flex;
+    border-radius: 30px;
+    position: relative;
+    flex-wrap: right;
+    border-color: antiquewhite;
+    position: right;
+
+}

@@ -1,0 +1,19 @@
+.banner{
+    height: 600px;
+    background-image: url(../../public/assets/img/bboy-image3.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.btn-banner{
+    display: inline-block;
+    border: 1px solid rgb(255, 255, 255);
+    margin: 8px;
+    padding: 9px;
+    background-color: #F0E9DE;
+    border-radius: 3px;
+    cursor: pointer;
+   
+}

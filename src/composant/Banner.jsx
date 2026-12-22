@@ -1,11 +1,15 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import "./Banner.css"
+import { useNavigate } from 'react-router-dom'
 
 function Banner({
     className="banner",
-    ctaTo= "/Presentation",
-    ctaLabel="Découvrez l'école",
+    ctaTo=["/presentation","/inscription"],
+    ctaLabel=["Découvrez l'école" , "inscrivez vous"]
 }) {
+    
+
     
   return (
     <>
@@ -20,7 +24,10 @@ function Banner({
                                     chaleureux et accueillant.
                                 </p>
 
-                                <Link to={ctaTo}>{ctaLabel}</Link>
+                              <Link className="btn-banner" to={ctaTo[0]}>{ctaLabel[0]}</Link>
+                              
+                              <Link className="btn-banner" to={ctaTo[1]}>{ctaLabel[1]}</Link>
+
                             </div>
                         </div>
                     </div>

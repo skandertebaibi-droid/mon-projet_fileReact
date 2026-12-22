@@ -7,7 +7,7 @@ function A_propos_de_lecole() {
      <>
       <main>
 
-        <Banner className="banner" ctaTo="/inscription" ctaLabel="Découvrez l'école"/>
+        <Banner/>
 
 
         <section>

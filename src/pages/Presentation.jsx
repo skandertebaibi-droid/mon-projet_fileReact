@@ -9,7 +9,7 @@ function Presentation() {
       <main>
     
 
-        <Banner className="banner" ctaTo="/inscription" ctaLabel="Découvrez l'école"/>
+        <Banner/>
 
         <section className="banner3">
             <h2>Proffesseur de breakdance</h2>
@@ -44,7 +44,7 @@ function Presentation() {
                     </div>
         
                     <div className="col-12 col-md-4">
-                        <h3>abonnement à l'année</h3>
+                        <h3>Abonnement à l'année</h3>
                         <p>800$ à l'année</p>
                         <button type="button">reservation</button>
                     </div>
@@ -53,17 +53,20 @@ function Presentation() {
         </section>
 
 
-        <section>
-          <div className='video-content'>
-            <h2>Découvrez le niveaux De notre proffeseur ce que il va apporter au etudient de l'ecole</h2>
-            <iframe src="https://youtu.be/embed/IRLR7KLwZRw?si=mbt_e4ewIT7ZytW5"
-            title="Decouvrez le niveaux De notre proffeseur ce que il va apporter au etudient de l'ecole"
-            className='video-iframe'
-            allowFullScreen
-            ></iframe>
-          </div>
-        </section>
-         
+              <section>
+                  <div className='video-content'>
+                      <h2>Découvrez le niveaux De notre proffeseur et ce qu'il va apporter au étudient de l'ecole</h2>
+                      <iframe src="https://www.youtube.com/embed/IRLR7KLwZRw?si=mbt_e4ewIT7ZytW5"
+                          title="Découvrez le niveau de notre professeur et ce qu'il va apporter aux étudiants de l'école"
+                          className="video-iframe"
+                          loading="lazy"
+                          referrerPolicy="strict-origin-when-cross-origin"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                          allowFullScreen
+                      ></iframe>
+                  </div>
+              </section>
+
 
 
         <section>
